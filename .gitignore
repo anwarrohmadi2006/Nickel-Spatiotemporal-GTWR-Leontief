@@ -10,3 +10,7 @@ __pycache__/
 .env
 venv/
 env/
+
+# Added by safe-push
+.env.*
+

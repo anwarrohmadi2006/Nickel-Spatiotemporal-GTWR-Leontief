@@ -1,27 +1,27 @@
-﻿KESDM,KementerianEnergidanSumberDayaMineral
-LHV,"LowerHeatingValue,NilaiKalorBawah"
-µg/Nm3,"Mikrogramperkubikmeternormal(pada101.325kPa,273.15K)"
-mg/Nm3,"Miligramperkubikmeternormal(pada101.325kPa,273.15K)"
-MtCO -eq 2,Jutatonsetarakarbondioksida
+﻿KESDM,Kementerian Energi dan Sumber Daya Mineral
+LHV,"Lower Heating Value,Nilai Kalor Bawah"
+µg/Nm 3,"Mikrogram per kubik meter normal(pada 101.325 k Pa,273.15 K)"
+mg/Nm 3,"Miligram per kubik meter normal(pada 101.325 k Pa,273.15 K)"
+Mt CO -eq 2,Jutatonsetara Karbon Dioksida
 MW,Megawatt
-MWh,"Megawatt-hour,Megawatt-jam"
-Nm3/GJ,"MeterkubiknormalperGigaJoule(pada101.325kPa,273.15K)"
-Nm3/MWh,"MeterkubiknormalmetreperMegawatt-jam(pada101.325kPa,273.15K)"
-NO 2,NitrogenDioksida
-NO x,NitrogenOksida
+M Wh,"Megawatt-hour,Megawatt-jam"
+Nm 3/GJ,"Meter kubik normal per Giga Joule(pada 101.325 k Pa,273.15 K)"
+Nm 3/M Wh,"Meter kubik normal meter per Megawatt-jam(pada 101.325 k Pa,273.15 K)"
+NO 2,Nitrogen Dioksida
+NO x,Nitrogen Oksida
 O 2,Oksigen
-O 3,"Ozon,permukaan"
-PDB,ProdukDomestikBruto
-PDRB,ProdukDomestikRegionalBruto
-PLN,PerusahaanListrikNegara
-PLTU,PembangkitListrikTenagaUap
-PM,"ParticulateMatter,Partikulat"
-PM 2.5,"Partikulatdenganpartikelyangberdiameter2,5mikronataukurang"
-PM 10,Partikulatdenganpartikelyangberdiameter10mikronataukurang
-RKEF,"RotaryKilnElectricFurnace,tungkulistriktanurputar"
-SO 2,Sulfurdioksida
-SO x,Sulfuroksida
-tpa,"Metrictonperannum,tonmetrikpertahun"
-UNEP,UnitedNationsEnvironmentProgramme
-USD,"UnitedStatesDollar,DollarAmerikaSerikat"
-WRF,WeatherResearchForecasting
+O 3,"Ozon, permukaan"
+PDB,Produk Domestik Bruto
+PDRB,Produk Domestik Regional Bruto
+PLN,Perusahaan Listrik Negara
+PLTU,Pembangkit Listrik Tenaga Uap
+PM,"Particulate Matter,Partikulat"
+PM 2.5,"Partikulat dengan partikel yang berdiameter 2,5 mikron atau kurang"
+PM 10,Partikulat dengan partikel yang berdiameter 10 mikron atau kurang
+RKEF,"Rotary Kiln Electric Furnace,tungku listrik tanur putar"
+SO 2,Sulfur dioksida
+SO x,Sulfur oksida
+tpa,"Metrictonperannum,ton metrik per tahun"
+UNEP,United Nations Environment Programme
+USD,"United States Dollar,Dollar Amerika Serikat"
+WRF,Weather Research Forecasting

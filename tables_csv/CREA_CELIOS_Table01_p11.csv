@@ -1,32 +1,32 @@
-﻿%Co,Persentasekandungancobalt
-%Ni,Persentasekandungannikel
-AMDAL,AnalisisMengenaiDampakLingkungan
-APC,"AirPollutionControl,AlatPengendaliPolusiUdara"
-BAU,"Business-As-Usual,BisnisSepertiBiasa"
-BF,"BlastFurnace,tanurtiup"
-CELIOS,CenterofEconomicandLawStudies
-CFPP,"Coal-firedPowerPlant,PembangkitListrikTenagaUap"
-CI,"ConfidenceInterval,IntervalKeyakinan"
-CO,KarbonMonoksida
-CO 2,KarbonDioksida
-COD,"CommercialOperationDate,TahunOperasiKomersial"
+﻿%Co,Persentase kandungan cobalt
+%Ni,Persentase kandungan nikel
+AMDAL,Analisis Mengenai Dampak Lingkungan
+APC,"Air Pollution Control,Alat Pengendali Polusi Udara"
+BAU,"Business-As-Usual,Bisnis Seperti Biasa"
+BF,"Blast Furnace,tanur tiup"
+CELIOS,Center of Economic and Law Studies
+CFPP,"Coal-fired Power Plant,Pembangkit Listrik Tenaga Uap"
+CI,"Confidence Interval,Interval Keyakinan"
+CO,Karbon Monoksida
+CO 2,Karbon Dioksida
+COD,"Commercial Operation Date,Tahun Operasi Komersial"
 Conc.,"Concentration,konsentrasi"
-EEA,EuropeanEnvironmentAgency
-EIA,EnvironmentalImpactAssessment
-ESG,"Environmental,Social,andGovernance"
-FGC,"FlueGasConcentration,KonsentrasiAsapBuang"
-GCPT,GlobalCoalPlantTracker
-PDB,ProdukDomestikBruto
-PDRB,ProdukDomestikRegionalBruto
-GEM,GlobalEnergyMonitor
+EEA,European Environment Agency
+EIA,Environmental Impact Assessment
+ESG,"Environmental,Social,and Governance"
+FGC,"Flue Gas Concentration,konsentrasi Asap Buang"
+GCPT,Global Coal Plant Tracker
+PDB,Produk Domestik Bruto
+PDRB,Produk Domestik Regional Bruto
+GEM,Global Energy Monitor
 GW,Gigawatt
-GtCO -eq 2,Gigatonsetarakarbondioksida
+Gt CO -eq 2,Gigatonsetara Karbon Dioksida
 ha,hektar
 Hg,Merkuri
-HPAL,"HighPressureAcidLeaching,prosespelindianpadatekanantinggi"
-Rp,RupiahIndonesia
-IEA,InternationalEnergyAgency
-IESR,InstituteforEssentialServicesReform
-IHME,InstituteforHealthMetricsandEvaluation
-int.USD,"Dollarinternasional,setaradengandayabeli1USD"
-JETP,"JustEnergyTransitionPartnership,KemitraanTransisiEnergiyangAdil"
+HPAL,"High Pressure Acid Leaching,proses pelindian pada tekanan tinggi"
+Rp,Rupiah Indonesia
+IEA,International Energy Agency
+IESR,Institutefor Essential Services Reform
+IHME,Institutefor Health Metricsand Evaluation
+int.USD,"Dollar internasional, setara dengan daya beli 1 USD"
+JETP,"Just Energy Transition Partnership,Kemitraan Transisi Energi yang Adil"
